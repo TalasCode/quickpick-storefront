@@ -1,0 +1,132 @@
+.item {
+    width: 100%;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px #cec9c915;
+    transition: 0.3s;
+    animation: fadeIn 1s;
+}
+
+.item-img-container {
+    position: relative;
+    overflow: hidden; /* Ensures the image does not overflow the container */
+}
+
+.item-image {
+    width: 100%;
+    height: 350px; /* Set a fixed height */
+    object-fit: cover; /* Ensures the image covers the entire container */
+    border-radius: 15px 15px 0px 0px;
+}
+
+.item-info {
+    padding: 20px;
+}
+
+.item-name-rating {
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.item-name-rating p {
+    font-size: 20px;
+    font-weight: 500;
+}
+
+.item-name-rating img {
+    width: 70px;
+}
+
+.item-desc {
+    color: #e2dcdc;
+    font-size: 12px;
+}
+
+.item-price {
+    color: tomato;
+    font-size: 22px;
+    font-weight: 500;
+    margin: 10px 0px;
+}
+
+.item-img-container .add {
+    width: 35px;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    cursor: pointer;
+    border-radius: 50%;
+}
+
+.item-counter {
+    cursor: pointer;
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 6px;
+    border-radius: 50px;
+    background-color: rgb(248, 247, 247);
+}
+
+.item-counter img {
+    width: 30px;
+}
+
+.item-price {
+    color: tomato;
+}
+
+:root .cartitemsp,
+:root .item-desc,
+:root .ratingstars,
+:root .namewe {
+    color: rgb(0, 0, 0);
+}
+
+.lightcolors .item-desc {
+    color: grey;
+}
+
+.lightcolors .cartitemsp,
+.lightcolors .item-info,
+.lightcolors .item-price,
+.lightcolors .ratingstars,
+.lightcolors .namewe {
+    color: rgb(240, 237, 237);
+}
+
+:root .item-counter,
+:root .item-info {
+    background-color: rgb(255, 255, 255);
+}
+
+.lightcolors .item-counter,
+.lightcolors .item-info {
+    background-color: #ffffff;
+}
+
+:root .item-img-container .add {
+    background-color: white;
+}
+
+.lightcolors .item-img-container .add {
+    background-color: black;
+}
+.out-of-stock-message {
+    position: absolute; /* Position it over the image */
+    top: 10px; /* Adjust the position as necessary */
+    left: 10px; /* Adjust the position as necessary */
+    background-color: rgba(255, 0, 0, 0.8); /* Red background with some transparency */
+    color: white; /* White text color */
+    padding: 5px 10px; /* Padding around the text */
+    border-radius: 5px; /* Rounded corners */
+    font-weight: bold; /* Bold text */
+    font-size: 1rem; /* Font size */
+    z-index: 10; /* Ensure it appears above other elements */
+    text-align: center; /* Center the text */
+}

@@ -1,0 +1,14 @@
+.logout-button {
+    margin: 20px;
+    padding: 10px 20px;
+    border-radius: 5px;
+    background-color: tomato;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.logout-button:hover {
+    background-color: #ff7f7f; /* A lighter shade of tomato */
+}
