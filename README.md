@@ -2,6 +2,10 @@
 
 Customer-facing e-commerce frontend for browsing products, managing a cart, applying coupons, placing orders, and tracking past purchases. This project is built with React and Vite and connects to a separate backend API running locally.
 
+## Project Status
+
+This is an older project snapshot from **October 2024**. The codebase is being published for reference/portfolio/archive purposes and may not reflect current production practices.
+
 ## Recommended Repository Name
 
 `quickpick-storefront`
